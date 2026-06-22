@@ -1,0 +1,18 @@
+﻿@model List< EntityFramework.Models.Learn>
+
+<h2>Student List</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+    </tr>
+
+    @foreach (var learn in Model)
+    {
+        <tr>
+            <td>@learn.Id</td>
+            <td>@learn.Name</td>
+        </tr>
+    }
+</table>
